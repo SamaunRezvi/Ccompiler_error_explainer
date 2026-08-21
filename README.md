@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="#quick-start">
-    <img src="assets/compiler-core-3d.gif" width="900" alt="3D compiler core transforming red error diagnostics into clean green code" />
+    <img src="assets/compiler-error-pipeline-3d.gif" width="900" alt="3D pipeline analyzing a C compiler error and producing corrected code" />
   </a>
 </p>
 
