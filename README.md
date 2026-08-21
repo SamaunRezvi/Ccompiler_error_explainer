@@ -1,14 +1,10 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14331f,100:0D1117&height=200&section=header&text=%3E_%20C%20Compiler%20Error%20Explainer&fontSize=38&fontColor=00FF41&fontAlignY=42&animation=fadeIn&desc=compile()%20%E2%86%92%20parse()%20%E2%86%92%20explain()&descAlignY=62&descAlign=50&descColor=63D9C7&fontFamily=Fira+Code" width="100%" alt="C Compiler Error Explainer banner" />
-</p>
+<h1 align="center">C Compiler Error Explainer</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00FF41&background=0D1117&center=true&vCenter=true&width=800&height=60&lines=%24+START_HERE.bat" alt="terminal prompt" />
-</p>
+<p align="center"><code>compile() → parse() → explain()</code></p>
 
 <p align="center">
   <a href="#quick-start">
-    <img src="assets/compiler-error-pipeline-3d.gif" width="900" alt="3D pipeline analyzing a C compiler error and producing corrected code" />
+    <img src="assets/compiler-diagnostic-3d.gif" width="900" alt="3D compiler diagnostic scanning a missing semicolon and presenting the corrected C code" />
   </a>
 </p>
 
@@ -162,5 +158,5 @@ intact in any copy or substantial portion of the code.
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=2000&color=2E3346&background=0D1117&center=true&vCenter=true&width=700&height=40&lines=%C2%A9+2026+Samaun+Rezvi.+Licensed+under+the+MIT+License." alt="copyright" />
+  <sub>© 2026 Samaun Rezvi. Licensed under the MIT License.</sub>
 </p>
