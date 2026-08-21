@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="#quick-start">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=1800&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&repeat=true&width=800&height=170&lines=%24+gcc+user_code.c;compiling...;error%3A+expected+%27%2C%27+or+%27%3B%27+before+%27printf%27;+++%5E~~~~~~;%3E+explained%3A+missing+semicolon+on+the+previous+line.;%3E+fix+applied.+recompiling...;compilation+successful." alt="terminal boot animation" />
+    <img src="assets/compiler-core-3d.gif" width="900" alt="3D compiler core transforming red error diagnostics into clean green code" />
   </a>
 </p>
 
