@@ -4,3 +4,4 @@
 *.o binary
 *.dll.a binary
 *.s binary
+tools/mingw/** linguist-vendored
