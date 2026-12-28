@@ -47,14 +47,14 @@ error and warning GCC reports, no matter how many there are.
 
 ## Features
 
-| | |
+| Feature | What it means |
 |---|---|
-| 🧠 **Explains every error** | Not just the first one. Hundreds of errors in one file get the same full treatment. |
-| 📦 **Zero install** | A trimmed, portable GCC ships inside the repo. No MSYS2, no PATH setup, no admin rights. |
-| 🔍 **Real diagnostics, not guesses** | Every explanation is derived from GCC's own output, not a canned response. |
-| 🖥️ **Works from VS Code or the terminal** | Built-in tasks for build, analyze, test, and debug. |
-| 📏 **No arbitrary limits** | File size, error count, and line length are unbounded, tested against a 300-error file. |
-| 🪟 **Handles messy Windows paths** | Works correctly even when the project lives under a folder name with spaces. |
+| **Explains every error** | Not just the first one. Hundreds of errors in one file get the same full treatment. |
+| **Zero install** | A trimmed, portable GCC ships inside the repo. No MSYS2, no PATH setup, no admin rights. |
+| **Real diagnostics, not guesses** | Every explanation is derived from GCC's own output, not a canned response. |
+| **Works from VS Code or the terminal** | Built-in tasks for build, analyze, test, and debug. |
+| **No arbitrary limits** | File size, error count, and line length are unbounded, tested against a 300-error file. |
+| **Handles messy Windows paths** | Works correctly even when the project lives under a folder name with spaces. |
 
 ## How It Works
 
